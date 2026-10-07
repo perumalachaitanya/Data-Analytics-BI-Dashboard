@@ -32,23 +32,6 @@ The dashboard provides important business KPIs, interactive visualizations, filt
 
 ---
 
-## 📂 Project Structure
-
-```text
-Data-Analytics-BI-Dashboard/
-│
-├── app.py
-├── requirements.txt
-├── README.md
-├── .gitignore
-│
-└── screenshots/
-    ├── dashboard.png
-    ├── analytics.png
-    └── filters.png
-
----
-
 ## 📸 Dashboard Screenshots
 
 ### Main Dashboard
